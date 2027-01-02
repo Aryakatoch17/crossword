@@ -1,0 +1,232 @@
+{
+  "design": {
+    "candidates": 72,
+    "creator_version": 3,
+    "raw_forecast": {
+      "sports_fan": 6.19,
+      "entertainment_fan": 6.57,
+      "current_affairs_fan": 6.24
+    },
+    "forecast": {
+      "sports_fan": 6.4,
+      "entertainment_fan": 6.8,
+      "current_affairs_fan": 6.5
+    },
+    "words": {
+      "1A": {
+        "answer": "INDORE",
+        "level": 3,
+        "in_headline": false,
+        "fame": 2,
+        "topic": "sports"
+      },
+      "1D": {
+        "answer": "INCENDIES",
+        "level": 2,
+        "in_headline": false,
+        "fame": 2,
+        "topic": "entertainment"
+      },
+      "2D": {
+        "answer": "ONIGIRI",
+        "level": 3,
+        "in_headline": false,
+        "fame": 2,
+        "topic": "other"
+      },
+      "3D": {
+        "answer": "MAJHI",
+        "level": 3,
+        "in_headline": false,
+        "fame": 2,
+        "topic": "current_affairs"
+      },
+      "4D": {
+        "answer": "STANTON",
+        "level": 3,
+        "in_headline": false,
+        "fame": 2,
+        "topic": "entertainment"
+      },
+      "5A": {
+        "answer": "GEOJIT",
+        "level": 1,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "current_affairs"
+      },
+      "6A": {
+        "answer": "ARONIAN",
+        "level": 4,
+        "in_headline": false,
+        "fame": 2,
+        "topic": "sports"
+      },
+      "7A": {
+        "answer": "SONIKA",
+        "level": 2,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "entertainment"
+      }
+    }
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "1A",
+        "letters_known": "______",
+        "guess": "INDORE",
+        "correct": true
+      },
+      {
+        "word": "1D",
+        "letters_known": "I________",
+        "guess": "INCEPTION",
+        "correct": false
+      },
+      {
+        "word": "6A",
+        "letters_known": "_______",
+        "guess": "ARONIAN",
+        "correct": true
+      },
+      {
+        "word": "5A",
+        "letters_known": "______",
+        "guess": "GEOJIT",
+        "correct": true
+      },
+      {
+        "word": "2D",
+        "letters_known": "O__G_R_",
+        "guess": "ONIGIRI",
+        "correct": true
+      },
+      {
+        "word": "3D",
+        "letters_known": "__J_I",
+        "guess": "MAJHI",
+        "correct": true
+      },
+      {
+        "word": "7A",
+        "letters_known": "______",
+        "guess": "MACHAN",
+        "correct": false
+      },
+      {
+        "word": "4D",
+        "letters_known": "_T_N___",
+        "guess": "STANTON",
+        "correct": true
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "7A",
+        "letters_known": "______",
+        "guess": "FRIEND",
+        "correct": false
+      },
+      {
+        "word": "4D",
+        "letters_known": "_______",
+        "guess": "STANTON",
+        "correct": true
+      },
+      {
+        "word": "3D",
+        "letters_known": "_____",
+        "guess": "MAJHI",
+        "correct": true
+      },
+      {
+        "word": "1D",
+        "letters_known": "_________",
+        "guess": "INCENDIES",
+        "correct": true
+      },
+      {
+        "word": "2D",
+        "letters_known": "_______",
+        "guess": "ONIGIRI",
+        "correct": true
+      },
+      {
+        "word": "7A",
+        "letters_known": "S_____",
+        "guess": "SONIKA",
+        "correct": true
+      },
+      {
+        "word": "5A",
+        "letters_known": "G__J_T",
+        "guess": "GEOJIT",
+        "correct": true
+      },
+      {
+        "word": "1A",
+        "letters_known": "I__O__",
+        "guess": "INDORE",
+        "correct": true
+      },
+      {
+        "word": "6A",
+        "letters_known": "_R__I_N",
+        "guess": "ARONIAN",
+        "correct": true
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "1D",
+        "letters_known": "_________",
+        "guess": "INCEPTION",
+        "correct": false
+      },
+      {
+        "word": "5A",
+        "letters_known": "______",
+        "guess": "GEOJIT",
+        "correct": true
+      },
+      {
+        "word": "3D",
+        "letters_known": "__J__",
+        "guess": "MAJHI",
+        "correct": true
+      },
+      {
+        "word": "7A",
+        "letters_known": "______",
+        "guess": "MACHAN",
+        "correct": false
+      },
+      {
+        "word": "2D",
+        "letters_known": "___G___",
+        "guess": "ONIGIRI",
+        "correct": true
+      },
+      {
+        "word": "4D",
+        "letters_known": "_T_____",
+        "guess": "STANTON",
+        "correct": true
+      },
+      {
+        "word": "1A",
+        "letters_known": "___O__",
+        "guess": "",
+        "correct": false
+      },
+      {
+        "word": "6A",
+        "letters_known": "_R__I_N",
+        "guess": "",
+        "correct": false
+      }
+    ]
+  }
+}

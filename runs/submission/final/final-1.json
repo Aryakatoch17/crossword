@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##SMITH##",
+    "K####H#M#",
+    "U####E#A#",
+    "M##W#NINI",
+    "ALLERI#K#",
+    "A##S###I#",
+    "ROWTA####",
+    "#########",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "SMITH",
+      "clue": "Retirement talk before the Sydney Test was \"all news to me\", said this Australian batter",
+      "topic": "sports",
+      "source": {
+        "title": "It's all news to me: Steve Smith dismisses retirement speculations",
+        "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/30/its-all-news-to-me-steve-smith-dismisses-retirement-speculations",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "THENI",
+      "clue": "CPI(M)'s Baby announced a court move on the delimitation panel at a rally in this Tamil Nadu place",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delimitation Commission formed to redraw Lok Sabha, Assembly seats; CEC Gyanesh Kumar among members",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/30/delimitation-commission-formed-to-redraw-lok-sabha-assembly-seats-cec-gyanesh-kumar-among-members",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "KUMAAR",
+      "clue": "Lyricist who wrote the words of 'Ro Len De' for Shah Rukh Khan's film King",
+      "topic": "entertainment",
+      "source": {
+        "title": "Singer Shahzad Ali on King: 'Being associated with Shah Rukh Khan sir is an incredible feeling'",
+        "url": "https://www.cinemaexpress.com/hindi/news/2026/Dec/30/singer-shahzad-ali-on-king-being-associated-with-shah-rukh-khan-sir-is-an-incredible-feeling",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "MANKI",
+      "clue": "Karnataka's first marine wildlife sanctuary protects the coast between Kasarkod and this place",
+      "topic": "other",
+      "source": {
+        "title": "Karnataka’s 1st marine wildlife sanctuary is here!",
+        "url": "https://www.newindianexpress.com/lifestyle/travel/2026/Dec/30/karnatakas-1st-marine-wildlife-sanctuary-is-here",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "WEST",
+      "clue": "Dune's costume designer, found where the sun goes down",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune: Part Three set to release in China after weeks of uncertainty",
+        "url": "https://www.cinemaexpress.com/english/news/2026/Dec/30/dune-part-three-set-to-release-in-china-after-weeks-of-uncertainty",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "NINI",
+      "clue": "Bibhu Mohapatra's gown at the Ritz Paris is paired with sea-themed gems from this jewellery name",
+      "topic": "other",
+      "source": {
+        "title": "Bibhu Mohapatra makes The Ritz Paris his year-round fashion address",
+        "url": "https://www.indulgexpress.com/fashion/trends/2026/Dec/30/bibhu-mohapatra-makes-the-ritz-paris-his-year-round-fashion-address",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ALLERI",
+      "clue": "Tamil Nadu site of a proposed pumped storage project, listed in Adani's reply to Congress",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adani Group categorically rejects Congress’s Adivasi land allegations",
+        "url": "https://www.newindianexpress.com/business/press-releases/2026/Dec/30/adani-group-categorically-rejects-congresss-adivasi-land-allegations",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "ROWTA",
+      "clue": "Assam's women's hockey captain, set to quit over money, told her story from this local place",
+      "topic": "sports",
+      "source": {
+        "title": "Assam women hockey team captain to quit sport due to financial constraints",
+        "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/30/assam-women-hockey-team-captain-to-quit-sport-due-to-financial-constraints",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "5D",
+          "guess": "WEST"
+        },
+        {
+          "word": "8A",
+          "guess": "ROWTA"
+        },
+        {
+          "word": "2D",
+          "guess": "THENI"
+        },
+        {
+          "word": "4D",
+          "guess": "TADRI"
+        },
+        {
+          "word": "3D",
+          "guess": "KUMAAR"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "3D",
+          "guess": "KUMAAR"
+        },
+        {
+          "word": "5D",
+          "guess": "WEST"
+        },
+        {
+          "word": "2D",
+          "guess": "THENI"
+        },
+        {
+          "word": "4D",
+          "guess": "KUMTA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "ROOTS"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "2D",
+          "guess": "THENI"
+        },
+        {
+          "word": "7A",
+          "guess": "ALLERI"
+        },
+        {
+          "word": "5D",
+          "guess": "WEST"
+        },
+        {
+          "word": "3D",
+          "guess": "KUMAAR"
+        },
+        {
+          "word": "4D",
+          "guess": "TADRI"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

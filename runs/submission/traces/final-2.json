@@ -1,0 +1,226 @@
+{
+  "design": {
+    "candidates": 67,
+    "creator_version": 5,
+    "raw_forecast": {
+      "sports_fan": 5.53,
+      "entertainment_fan": 6.53,
+      "current_affairs_fan": 5.58
+    },
+    "forecast": {
+      "sports_fan": 5.7,
+      "entertainment_fan": 6.7,
+      "current_affairs_fan": 5.8
+    },
+    "words": {
+      "1D": {
+        "answer": "SATHI",
+        "level": 3,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "entertainment"
+      },
+      "2A": {
+        "answer": "UGANDA",
+        "level": 2,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "current_affairs"
+      },
+      "3D": {
+        "answer": "AURA",
+        "level": 2,
+        "in_headline": false,
+        "fame": 2,
+        "topic": "entertainment"
+      },
+      "4A": {
+        "answer": "TUDU",
+        "level": 2,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "current_affairs"
+      },
+      "5D": {
+        "answer": "DAIMARY",
+        "level": 2,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "sports"
+      },
+      "6A": {
+        "answer": "MALTI",
+        "level": 3,
+        "in_headline": false,
+        "fame": 2,
+        "topic": "entertainment"
+      },
+      "6D": {
+        "answer": "MBUNA",
+        "level": 2,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "other"
+      },
+      "7A": {
+        "answer": "KOMAL",
+        "level": 2,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "sports"
+      }
+    }
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "7A",
+        "letters_known": "_____",
+        "guess": "KOMAL",
+        "correct": true
+      },
+      {
+        "word": "6D",
+        "letters_known": "_____",
+        "guess": "MBUNA",
+        "correct": true
+      },
+      {
+        "word": "6A",
+        "letters_known": "M____",
+        "guess": "MALTI",
+        "correct": true
+      },
+      {
+        "word": "3D",
+        "letters_known": "___A",
+        "guess": "AURA",
+        "correct": true
+      },
+      {
+        "word": "5D",
+        "letters_known": "____A__",
+        "guess": "DAIMARY",
+        "correct": true
+      },
+      {
+        "word": "2A",
+        "letters_known": "__A___",
+        "guess": "UGANDA",
+        "correct": true
+      },
+      {
+        "word": "1D",
+        "letters_known": "_A__I",
+        "guess": "SATHI",
+        "correct": true
+      },
+      {
+        "word": "4A",
+        "letters_known": "T_D_",
+        "guess": "",
+        "correct": false
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "3D",
+        "letters_known": "____",
+        "guess": "AURA",
+        "correct": true
+      },
+      {
+        "word": "1D",
+        "letters_known": "_____",
+        "guess": "SATHI",
+        "correct": true
+      },
+      {
+        "word": "6D",
+        "letters_known": "_____",
+        "guess": "MBUNA",
+        "correct": true
+      },
+      {
+        "word": "2A",
+        "letters_known": "__A__A",
+        "guess": "UGANDA",
+        "correct": true
+      },
+      {
+        "word": "6A",
+        "letters_known": "MA__I",
+        "guess": "MALTI",
+        "correct": true
+      },
+      {
+        "word": "5D",
+        "letters_known": "_______",
+        "guess": "DAIMARY",
+        "correct": true
+      },
+      {
+        "word": "4A",
+        "letters_known": "T_D_",
+        "guess": "",
+        "correct": false
+      },
+      {
+        "word": "7A",
+        "letters_known": "___A_",
+        "guess": "SONAM",
+        "correct": false
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "3D",
+        "letters_known": "____",
+        "guess": "AURA",
+        "correct": true
+      },
+      {
+        "word": "4A",
+        "letters_known": "____",
+        "guess": "TUDU",
+        "correct": true
+      },
+      {
+        "word": "2A",
+        "letters_known": "__A___",
+        "guess": "UGANDA",
+        "correct": true
+      },
+      {
+        "word": "6A",
+        "letters_known": "_A___",
+        "guess": "MALTI",
+        "correct": true
+      },
+      {
+        "word": "6D",
+        "letters_known": "M____",
+        "guess": "MBUNA",
+        "correct": true
+      },
+      {
+        "word": "1D",
+        "letters_known": "_AT_I",
+        "guess": "SATHI",
+        "correct": true
+      },
+      {
+        "word": "5D",
+        "letters_known": "D______",
+        "guess": "DAIMARY",
+        "correct": true
+      },
+      {
+        "word": "7A",
+        "letters_known": "___A_",
+        "guess": "",
+        "correct": false
+      }
+    ]
+  }
+}

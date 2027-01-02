@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-25",
+  "grid": [
+    "###S###H#",
+    "MINAKSHI#",
+    "#Y#L###G#",
+    "#E#U#K#H#",
+    "#R#T#U#G#",
+    "V##E#N#R#",
+    "E###SAKO#",
+    "T####F#V#",
+    "ODISHA#E#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "SALUTE",
+      "clue": "Hand-to-forehead military greeting; Naseeruddin Shah offered a two-finger one to his critics",
+      "topic": "entertainment",
+      "source": {
+        "title": "Naseeruddin Shah hits back at Karan Johar for ‘respect deserves seniority’ remark over his Dhurandhar comment row",
+        "url": "https://www.cinemaexpress.com/hindi/news/2026/Dec/25/naseeruddin-shah-hits-back-at-karan-johar-for-respect-deserves-seniority-remark-over-his-dhurandhar-remarks-row",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "HIGHGROVE",
+      "clue": "Country home where King Charles recorded his Christmas message for the first time",
+      "topic": "current_affairs",
+      "source": {
+        "title": "King Charles uses Christmas speech to call for compassion in age of rapid tech advances",
+        "url": "https://www.newindianexpress.com/world/2026/Dec/25/king-charles-uses-christmas-speech-to-call-for-compassion-in-age-of-rapid-tech-advances",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "MINAKSHI",
+      "clue": "Boxer from Rurki, Haryana, who beat Sakshi Chaudhary to win the national 51kg title",
+      "topic": "sports",
+      "source": {
+        "title": "Stronger & better: Minakshi lives up to promise to get closer to Olympic dream",
+        "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/25/stronger-better-minakshi-lives-up-to-promise-to-get-closer-to-olympic-dream",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "IYER",
+      "clue": "Shreyas, the India T20 captain backed by Gavaskar despite a lean run with the bat",
+      "topic": "sports",
+      "source": {
+        "title": "Iyer's place should not be questioned over lean run, players responding to his leadership: Gavaskar",
+        "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/25/iyers-place-should-not-be-questioned-over-lean-run-players-responding-to-his-leadership-gavaskar",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "KUNAFA",
+      "clue": "Crisp, syrupy Middle Eastern pastry whose Dubai chocolate version is still trending in Kolkata",
+      "topic": "other",
+      "source": {
+        "title": "Top food trends of 2027: What Kolkata chefs are predicting",
+        "url": "https://www.indulgexpress.com/food/trends/2026/Dec/25/top-food-trends-of-2027-what-kolkata-chefs-are-predicting",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "VETO",
+      "clue": "Trump hinted at it, then agreed to sign the chip export bill: a president's blocking power",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Severely undermines' bilateral ties: China vows retaliation over US chip export controls",
+        "url": "https://www.newindianexpress.com/world/2026/Dec/25/severely-undermines-bilateral-ties-china-vows-retaliation-over-us-chip-export-controls",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "SAKO",
+      "clue": "Yugo ___, Japanese filmmaker who teamed up with Ram Mohan on a 1992 animated Ramayana",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana locks Japan release date",
+        "url": "https://www.cinemaexpress.com/hindi/news/2026/Dec/25/ramayana-locks-japan-release-date",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ODISHA",
+      "clue": "Shoot-out winners over Maharashtra, into the women's hockey final: an eastern state",
+      "topic": "sports",
+      "source": {
+        "title": "Punjab, Odisha reach final of women's hockey nationals",
+        "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/25/punjab-odisha-reach-final-of-womens-hockey-nationals",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "3A",
+          "guess": "MINAKSHI"
+        },
+        {
+          "word": "7A",
+          "guess": "SAKO"
+        },
+        {
+          "word": "1D",
+          "guess": "SALUTE"
+        },
+        {
+          "word": "4D",
+          "guess": "IYER"
+        },
+        {
+          "word": "6D",
+          "guess": "VETO"
+        },
+        {
+          "word": "2D",
+          "guess": "HIGHGROVE"
+        },
+        {
+          "word": "5D",
+          "guess": "KUNAFA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SAKO"
+        },
+        {
+          "word": "1D",
+          "guess": "SALUTE"
+        },
+        {
+          "word": "8A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "2D",
+          "guess": "HIGHGROVE"
+        },
+        {
+          "word": "4D",
+          "guess": "IYER"
+        },
+        {
+          "word": "6D",
+          "guess": "VETO"
+        },
+        {
+          "word": "3A",
+          "guess": "MINAKSHI"
+        },
+        {
+          "word": "5D",
+          "guess": "KUNAFA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "1D",
+          "guess": "SALUTE"
+        },
+        {
+          "word": "6D",
+          "guess": "VETO"
+        },
+        {
+          "word": "2D",
+          "guess": "HIGHGROVE"
+        },
+        {
+          "word": "4D",
+          "guess": "IYER"
+        },
+        {
+          "word": "3A",
+          "guess": "MINAKSHI"
+        },
+        {
+          "word": "7A",
+          "guess": "SAKO"
+        },
+        {
+          "word": "5D",
+          "guess": "KUNAFA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

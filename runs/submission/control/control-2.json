@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "control-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "####Y###P",
+    "###MOHALI",
+    "####G###S",
+    "###DILJIT",
+    "###H####A",
+    "##COWS##C",
+    "###K#C##H",
+    "###H#A##I",
+    "##JAMMU#O"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "YOGI",
+      "clue": "Practitioner of downward dogs, or first name of Tamil star Babu, now 300 films old",
+      "topic": "entertainment",
+      "source": {
+        "title": "Arjunan Per Paththu Movie Review: Yogi Babu Shines in This Engaging Crime Thriller, But the Climax Falters",
+        "url": "https://www.cinemaexpress.com/tamil/review/2026/Dec/31/arjunan-per-paththu-movie-review-yogi-babu-shines-in-this-engaging-crime-thriller-but-the-climax-falters",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "PISTACHIO",
+      "clue": "Green nut often found in kulfi; its shade coloured Radhika Merchant's saree blouse",
+      "topic": "other",
+      "source": {
+        "title": "Radhika Merchant turns heads in a rose-pink embroidered saree with a surprising pistachio-green twist",
+        "url": "https://www.indulgexpress.com/fashion/trends/2026/Dec/31/radhika-merchant-turns-heads-in-a-rose-pink-embroidered-saree-with-a-surprising-pistachio-green-twist",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "MOHALI",
+      "clue": "City where Pipers hockey captain Hardik Singh began as a ball boy",
+      "topic": "sports",
+      "source": {
+        "title": "New-look men's team of APL Pipers keen to improve from disappointment",
+        "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/31/new-look-mens-team-of-apl-pipers-keen-to-improve-from-disappointment",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "DILJIT",
+      "clue": "First name of the singer filmed hugging his mother in Ludhiana before his New Year's Eve show",
+      "topic": "entertainment",
+      "source": {
+        "title": "Diljit Dosanjh hugs his mother at their Ludhiana home before closing his 2026 tour on New Year’s Eve",
+        "url": "https://www.indulgexpress.com/entertainment/celebs/2026/Dec/31/diljit-dosanjh-hugs-his-mother-at-their-ludhiana-home-before-closing-his-2026-tour-on-new-years-eve",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "DHOKHA",
+      "clue": "Hindi word for betrayal that comes just before the colon in Netflix's Sukesh Chandrashekhar title",
+      "topic": "other",
+      "source": {
+        "title": "Delhi HC to hear Sukesh Chandrashekhar’s plea against Netflix documentary on January 4",
+        "url": "https://www.newindianexpress.com/cities/delhi/2026/Dec/31/delhi-hc-to-hear-sukesh-chandrashekhars-plea-against-netflix-documentary-on-january-4",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "COWS",
+      "clue": "Gucci-owner's boss said sorry for likening big-spending clients to these farm animals",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Went too far': Gucci-owner Kering CEO apologises over client 'cows' jibe",
+        "url": "https://www.newindianexpress.com/business/2026/Dec/31/went-too-far-gucci-owner-kering-ceo-apologises-over-client-cows-jibe",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "SCAM",
+      "clue": "Kane Williamson got letters about his knighthood and took them for this sort of trickery",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand great Kane Williamson knighted for services to cricket",
+        "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/31/new-zealand-great-kane-williamson-knighted-for-services-to-cricket-2",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "JAMMU",
+      "clue": "City whose Government Medical College has banned senior resident doctors from private practice",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Government Medical College Jammu bans private practice by senior resident doctors",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/31/government-medical-college-jammu-bans-private-practice-by-senior-resident-doctors",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "SCAM"
+        },
+        {
+          "word": "2D",
+          "guess": "PISTACHIO"
+        },
+        {
+          "word": "1D",
+          "guess": "YOGI"
+        },
+        {
+          "word": "3A",
+          "guess": "MOHALI"
+        },
+        {
+          "word": "5A",
+          "guess": "COWS"
+        },
+        {
+          "word": "4A",
+          "guess": "DILJIT"
+        },
+        {
+          "word": "7A",
+          "guess": "JAMMU"
+        },
+        {
+          "word": "4D",
+          "guess": "DHOKHA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "DILJIT"
+        },
+        {
+          "word": "1D",
+          "guess": "YOGI"
+        },
+        {
+          "word": "2D",
+          "guess": "PISTACHIO"
+        },
+        {
+          "word": "4D",
+          "guess": "DHOKHA"
+        },
+        {
+          "word": "7A",
+          "guess": "JAMMU"
+        },
+        {
+          "word": "5A",
+          "guess": "COWS"
+        },
+        {
+          "word": "6D",
+          "guess": "SCAM"
+        },
+        {
+          "word": "3A",
+          "guess": "MOHALI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "JAMMU"
+        },
+        {
+          "word": "5A",
+          "guess": "COWS"
+        },
+        {
+          "word": "1D",
+          "guess": "YOGI"
+        },
+        {
+          "word": "2D",
+          "guess": "PISTACHIO"
+        },
+        {
+          "word": "4A",
+          "guess": "DILJIT"
+        },
+        {
+          "word": "6D",
+          "guess": "SCAM"
+        },
+        {
+          "word": "4D",
+          "guess": "DHOKHA"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

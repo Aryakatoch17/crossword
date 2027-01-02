@@ -1,0 +1,226 @@
+{
+  "design": {
+    "candidates": 68,
+    "creator_version": 0,
+    "raw_forecast": {
+      "sports_fan": 5.47,
+      "entertainment_fan": 5.48,
+      "current_affairs_fan": 5.49
+    },
+    "forecast": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.5,
+      "current_affairs_fan": 5.5
+    },
+    "words": {
+      "1A": {
+        "answer": "PETRAPOLE",
+        "level": 2,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "current_affairs"
+      },
+      "2D": {
+        "answer": "TEWOLDE",
+        "level": 4,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "current_affairs"
+      },
+      "3D": {
+        "answer": "JUMANJI",
+        "level": 1,
+        "in_headline": true,
+        "fame": 3,
+        "topic": "entertainment"
+      },
+      "4D": {
+        "answer": "STICKY",
+        "level": 2,
+        "in_headline": true,
+        "fame": 3,
+        "topic": "other"
+      },
+      "5A": {
+        "answer": "LIJOMOL",
+        "level": 4,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "entertainment"
+      },
+      "6D": {
+        "answer": "LOAN",
+        "level": 1,
+        "in_headline": true,
+        "fame": 3,
+        "topic": "current_affairs"
+      },
+      "7A": {
+        "answer": "CHESS",
+        "level": 1,
+        "in_headline": false,
+        "fame": 3,
+        "topic": "sports"
+      },
+      "8A": {
+        "answer": "DHIR",
+        "level": 3,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "sports"
+      }
+    }
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "1A",
+        "letters_known": "_________",
+        "guess": "PETRAPOLE",
+        "correct": true
+      },
+      {
+        "word": "3D",
+        "letters_known": "_______",
+        "guess": "JUMANJI",
+        "correct": true
+      },
+      {
+        "word": "7A",
+        "letters_known": "_____",
+        "guess": "CHESS",
+        "correct": true
+      },
+      {
+        "word": "6D",
+        "letters_known": "____",
+        "guess": "LOAN",
+        "correct": true
+      },
+      {
+        "word": "4D",
+        "letters_known": "___C__",
+        "guess": "STICKY",
+        "correct": true
+      },
+      {
+        "word": "8A",
+        "letters_known": "__I_",
+        "guess": "",
+        "correct": false
+      },
+      {
+        "word": "2D",
+        "letters_known": "T_____E",
+        "guess": "",
+        "correct": false
+      },
+      {
+        "word": "5A",
+        "letters_known": "____M_L",
+        "guess": "",
+        "correct": false
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "3D",
+        "letters_known": "_______",
+        "guess": "JUMANJI",
+        "correct": true
+      },
+      {
+        "word": "4D",
+        "letters_known": "______",
+        "guess": "STICKY",
+        "correct": true
+      },
+      {
+        "word": "5A",
+        "letters_known": "____M__",
+        "guess": "LIJOMOL",
+        "correct": true
+      },
+      {
+        "word": "7A",
+        "letters_known": "C____",
+        "guess": "CHESS",
+        "correct": true
+      },
+      {
+        "word": "6D",
+        "letters_known": "L___",
+        "guess": "LOAN",
+        "correct": true
+      },
+      {
+        "word": "1A",
+        "letters_known": "_________",
+        "guess": "PETRAPOLE",
+        "correct": true
+      },
+      {
+        "word": "8A",
+        "letters_known": "__I_",
+        "guess": "",
+        "correct": false
+      },
+      {
+        "word": "2D",
+        "letters_known": "T___L_E",
+        "guess": "",
+        "correct": false
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "1A",
+        "letters_known": "_________",
+        "guess": "PETRAPOLE",
+        "correct": true
+      },
+      {
+        "word": "2D",
+        "letters_known": "T______",
+        "guess": "TEWOLDE",
+        "correct": true
+      },
+      {
+        "word": "3D",
+        "letters_known": "_______",
+        "guess": "JUMANJI",
+        "correct": true
+      },
+      {
+        "word": "4D",
+        "letters_known": "______",
+        "guess": "STICKY",
+        "correct": true
+      },
+      {
+        "word": "6D",
+        "letters_known": "____",
+        "guess": "LOAN",
+        "correct": true
+      },
+      {
+        "word": "7A",
+        "letters_known": "C_E__",
+        "guess": "CHESS",
+        "correct": true
+      },
+      {
+        "word": "8A",
+        "letters_known": "__I_",
+        "guess": "",
+        "correct": false
+      },
+      {
+        "word": "5A",
+        "letters_known": "L___M_L",
+        "guess": "",
+        "correct": false
+      }
+    ]
+  }
+}

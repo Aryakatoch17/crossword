@@ -1,0 +1,256 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "##BAGHAEI",
+    "#####U###",
+    "##T##D###",
+    "#KISHAN##",
+    "##W####S#",
+    "##A#K##I#",
+    "##RAAKESH",
+    "##I#R##S#",
+    "###MADDUR"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "BAGHAEI",
+      "clue": "Foreign ministers are due in Tehran for Sunday talks, says this Iranian spokesperson",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Iran will meet with regional foreign ministers as tensions rise",
+        "url": "https://www.newindianexpress.com/world/2027/Jan/01/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "HUDA",
+      "clue": "Creator Thamanna, who likes floor-length bodycon and heels for a party night, by first name",
+      "topic": "other",
+      "source": {
+        "title": "Bengaluru fashion experts share party-ready styling ideas",
+        "url": "https://www.newindianexpress.com/cities/bengaluru/2027/Jan/01/bengaluru-fashion-experts-share-party-ready-styling-ideas",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "TIWARI",
+      "clue": "Boxing's federation is suspended, but this Maharashtra official still wants the nationals held",
+      "topic": "sports",
+      "source": {
+        "title": "Men's boxing nationals in spotlight after BFI suspension",
+        "url": "https://www.newindianexpress.com/sport/sports-news/2027/Jan/01/mens-nationals-in-spotlight-after-bfi-suspension",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "KISHAN",
+      "clue": "Put a K before his first name to get this surname, now being tried at No. 4 for India",
+      "topic": "sports",
+      "source": {
+        "title": "New Year, new challenge: ODIs in focus as India look to solve World Cup puzzle",
+        "url": "https://www.newindianexpress.com/sport/cricket/2027/Jan/01/new-year-new-challenge-odis-in-focus-as-india-look-to-solve-world-cup-puzzle",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "SISSU",
+      "clue": "Snow left 40 to 50 vehicles stranded near this Himachal spot on the way to Manali",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Himachal: Over 170 roads closed after snowfall in higher reaches",
+        "url": "https://www.newindianexpress.com/india/2027/Jan/01/himachal-over-170-roads-closed-after-snowfall-in-higher-reaches",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "KARA",
+      "clue": "Old Portuguese mint in Fort Kochi starts a new life as this art-filled boutique stay",
+      "topic": "other",
+      "source": {
+        "title": "Bring in the festive season at this brand new property in Fort Kochi!",
+        "url": "https://www.indulgexpress.com/travel/2027/Jan/01/bring-in-the-festive-season-at-this-brand-new-property-in-fort-kochi",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "RAAKESH",
+      "clue": "Hrithik's dad's name with an extra A: the coach who got Suhana fighting fit for King",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hrithik Roshan praises Suhana Khan’s hard work for King's action sequences",
+        "url": "https://www.cinemaexpress.com/hindi/news/2027/Jan/01/hrithik-roshan-praises-suhana-khans-hard-work-for-kings-action-sequences",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "MADDUR",
+      "clue": "Karnataka town in Mandya district where a real case inspired the film Kumbha Sambhava",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kumbha Sambhava locks release date",
+        "url": "https://www.cinemaexpress.com/kannada/news/2027/Jan/01/kumbha-sambhava-locks-release-date",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "3D",
+          "guess": "TIWARI"
+        },
+        {
+          "word": "7A",
+          "guess": "RAKESHA"
+        },
+        {
+          "word": "1A",
+          "guess": "BAGHAEI"
+        },
+        {
+          "word": "5D",
+          "guess": "MARHI"
+        },
+        {
+          "word": "8A",
+          "guess": "MADDUR"
+        },
+        {
+          "word": "6D",
+          "guess": "CASA"
+        },
+        {
+          "word": "5D",
+          "guess": "SISSU"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "MADDUR"
+        },
+        {
+          "word": "7A",
+          "guess": "RAAKESH"
+        },
+        {
+          "word": "1A",
+          "guess": "BAGHAEI"
+        },
+        {
+          "word": "4A",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "6D",
+          "guess": "CASA"
+        },
+        {
+          "word": "5D",
+          "guess": "SISSU"
+        },
+        {
+          "word": "2D",
+          "guess": "HIYA"
+        },
+        {
+          "word": "3D",
+          "guess": "TIMBRE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BAGHAEI"
+        },
+        {
+          "word": "4A",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SISSU"
+        },
+        {
+          "word": "8A",
+          "guess": "MADDUR"
+        },
+        {
+          "word": "6D",
+          "guess": "CASA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "HIRA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

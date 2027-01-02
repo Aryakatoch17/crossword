@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#CREASE##",
+    "#####U###",
+    "#BARODA#S",
+    "##R##E##W",
+    "#DAFOE##E",
+    "##T##PUNE",
+    "##T#####P",
+    "##A######",
+    "##IRANDU#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "CREASE",
+      "clue": "New press dries shirts in minutes, but a sharp one of these on the sleeve still needs a board",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Hate ironing clothes? This automatic garment press promises dry, wrinkle-free shirts in 8 to 12 minutes",
+        "url": "https://www.indulgexpress.com/gadgets/2026/Dec/27/hate-ironing-clothes-this-automatic-garment-press-promises-dry-wrinkle-free-shirts-in-8-to-12-minutes",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SUDEEP",
+      "clue": "Kannada film star who hosts Bigg Boss Kannada, which has reached its Season 13 finale",
+      "topic": "entertainment",
+      "source": {
+        "title": "Six evicted contestants missing from Bigg Boss Kannada 13 grand finale stage",
+        "url": "https://www.cinemaexpress.com/kannada/news/2026/Dec/27/six-evicted-contestants-missing-from-bigg-boss-kannada-13-grand-finale-stage",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "BARODA",
+      "clue": "A broad reshuffle produces the side that ended Tamil Nadu's winning run",
+      "topic": "sports",
+      "source": {
+        "title": "Vijay Hazare Trophy: Baroda put brakes on TN's unbeaten run",
+        "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/27/vijay-hazare-trophy-baroda-put-brakes-on-tns-unbeaten-run",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "ARATTAI",
+      "clue": "Homegrown messaging app that could be linked with WhatsApp under a government proposal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Govt proposes interoperability between instant messaging apps",
+        "url": "https://www.newindianexpress.com/business/2026/Dec/27/govt-proposes-interoperability-between-instant-messaging-apps",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "SWEEP",
+      "clue": "Win every match of a series, as India did 3-0 against Sri Lanka in the T20Is",
+      "topic": "sports",
+      "source": {
+        "title": "India sweep T20I series 3-0 after 17-run win in final match against Sri Lanka",
+        "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/27/india-sweep-t20i-series-3-0-after-17-run-win-in-final-match-against-sri-lanka",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "DAFOE",
+      "clue": "Actor denied his 'Bah, humbug!' after a rival Dickens film got there first",
+      "topic": "entertainment",
+      "source": {
+        "title": "Robert Eggers says A Christmas Carol was shelved after 'another director/actor duo beat us to it'",
+        "url": "https://www.cinemaexpress.com/english/news/2026/Dec/27/robert-eggers-says-a-christmas-carol-was-shelved-after-another-directoractor-duo-beat-us-to-it",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "PUNE",
+      "clue": "City where Sooryavanshi raced to a 17-ball fifty against Sri Lanka",
+      "topic": "sports",
+      "source": {
+        "title": "Sooryavanshi show as Men in Blue finish year on a high",
+        "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/27/sooryavanshi-show-as-men-in-blue-finish-year-on-a-high",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "IRANDU",
+      "clue": "Vishnu Vishal is moved by fans' love for a film whose title starts with this Tamil number",
+      "topic": "entertainment",
+      "source": {
+        "title": "Vishnu Vishal on Irandu Vaanam response: 'Never received this much love'",
+        "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/27/vishnu-vishal-on-irandu-vaanam-response-never-received-this-much-love",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "PUNE"
+        },
+        {
+          "word": "3A",
+          "guess": "BARODA"
+        },
+        {
+          "word": "2D",
+          "guess": "SUDEEP"
+        },
+        {
+          "word": "1A",
+          "guess": "CREASE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "ARATTAI"
+        },
+        {
+          "word": "8A",
+          "guess": "IRANDU"
+        },
+        {
+          "word": "5D",
+          "guess": "SWEEP"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SUDEEP"
+        },
+        {
+          "word": "6A",
+          "guess": "DAFOE"
+        },
+        {
+          "word": "8A",
+          "guess": "IRANDU"
+        },
+        {
+          "word": "4D",
+          "guess": "ARATTAI"
+        },
+        {
+          "word": "3A",
+          "guess": "BARODA"
+        },
+        {
+          "word": "1A",
+          "guess": "CREASE"
+        },
+        {
+          "word": "7A",
+          "guess": "PUNE"
+        },
+        {
+          "word": "5D",
+          "guess": "SWEEP"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CREASE"
+        },
+        {
+          "word": "4D",
+          "guess": "ARATTAI"
+        },
+        {
+          "word": "2D",
+          "guess": "SUDEEP"
+        },
+        {
+          "word": "3A",
+          "guess": "BARODA"
+        },
+        {
+          "word": "8A",
+          "guess": "IRANDU"
+        },
+        {
+          "word": "5D",
+          "guess": "SWEEP"
+        },
+        {
+          "word": "7A",
+          "guess": "PUNE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

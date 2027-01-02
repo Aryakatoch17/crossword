@@ -1,0 +1,238 @@
+{
+  "design": {
+    "candidates": 67,
+    "creator_version": 5,
+    "raw_forecast": {
+      "sports_fan": 5.38,
+      "entertainment_fan": 6.42,
+      "current_affairs_fan": 5.57
+    },
+    "forecast": {
+      "sports_fan": 5.6,
+      "entertainment_fan": 6.6,
+      "current_affairs_fan": 5.7
+    },
+    "words": {
+      "1A": {
+        "answer": "BAGHAEI",
+        "level": 2,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "current_affairs"
+      },
+      "2D": {
+        "answer": "HUDA",
+        "level": 2,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "other"
+      },
+      "3D": {
+        "answer": "TIWARI",
+        "level": 2,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "sports"
+      },
+      "4A": {
+        "answer": "KISHAN",
+        "level": 3,
+        "in_headline": false,
+        "fame": 2,
+        "topic": "sports"
+      },
+      "5D": {
+        "answer": "SISSU",
+        "level": 2,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "current_affairs"
+      },
+      "6D": {
+        "answer": "KARA",
+        "level": 2,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "other"
+      },
+      "7A": {
+        "answer": "RAAKESH",
+        "level": 3,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "entertainment"
+      },
+      "8A": {
+        "answer": "MADDUR",
+        "level": 1,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "entertainment"
+      }
+    }
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "4A",
+        "letters_known": "______",
+        "guess": "KISHAN",
+        "correct": true
+      },
+      {
+        "word": "3D",
+        "letters_known": "_I____",
+        "guess": "TIWARI",
+        "correct": true
+      },
+      {
+        "word": "7A",
+        "letters_known": "R______",
+        "guess": "RAKESHA",
+        "correct": false
+      },
+      {
+        "word": "1A",
+        "letters_known": "_______",
+        "guess": "BAGHAEI",
+        "correct": true
+      },
+      {
+        "word": "5D",
+        "letters_known": "_____",
+        "guess": "MARHI",
+        "correct": false
+      },
+      {
+        "word": "8A",
+        "letters_known": "______",
+        "guess": "MADDUR",
+        "correct": true
+      },
+      {
+        "word": "6D",
+        "letters_known": "___A",
+        "guess": "CASA",
+        "correct": false
+      },
+      {
+        "word": "5D",
+        "letters_known": "____U",
+        "guess": "SISSU",
+        "correct": true
+      },
+      {
+        "word": "2D",
+        "letters_known": "H__A",
+        "guess": "",
+        "correct": false
+      },
+      {
+        "word": "7A",
+        "letters_known": "R____S_",
+        "guess": "",
+        "correct": false
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "8A",
+        "letters_known": "______",
+        "guess": "MADDUR",
+        "correct": true
+      },
+      {
+        "word": "7A",
+        "letters_known": "_______",
+        "guess": "RAAKESH",
+        "correct": true
+      },
+      {
+        "word": "1A",
+        "letters_known": "_______",
+        "guess": "BAGHAEI",
+        "correct": true
+      },
+      {
+        "word": "4A",
+        "letters_known": "______",
+        "guess": "KISHAN",
+        "correct": true
+      },
+      {
+        "word": "6D",
+        "letters_known": "_A_A",
+        "guess": "CASA",
+        "correct": false
+      },
+      {
+        "word": "5D",
+        "letters_known": "__S_U",
+        "guess": "SISSU",
+        "correct": true
+      },
+      {
+        "word": "2D",
+        "letters_known": "H__A",
+        "guess": "HIYA",
+        "correct": false
+      },
+      {
+        "word": "3D",
+        "letters_known": "_I__R_",
+        "guess": "TIMBRE",
+        "correct": false
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "1A",
+        "letters_known": "_______",
+        "guess": "BAGHAEI",
+        "correct": true
+      },
+      {
+        "word": "4A",
+        "letters_known": "______",
+        "guess": "KISHAN",
+        "correct": true
+      },
+      {
+        "word": "5D",
+        "letters_known": "_____",
+        "guess": "SISSU",
+        "correct": true
+      },
+      {
+        "word": "8A",
+        "letters_known": "____U_",
+        "guess": "MADDUR",
+        "correct": true
+      },
+      {
+        "word": "6D",
+        "letters_known": "___A",
+        "guess": "CASA",
+        "correct": false
+      },
+      {
+        "word": "7A",
+        "letters_known": "_____S_",
+        "guess": "",
+        "correct": false
+      },
+      {
+        "word": "2D",
+        "letters_known": "H__A",
+        "guess": "HIRA",
+        "correct": false
+      },
+      {
+        "word": "3D",
+        "letters_known": "_I____",
+        "guess": "",
+        "correct": false
+      }
+    ]
+  }
+}

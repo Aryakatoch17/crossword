@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-28",
+  "grid": [
+    "INDORE###",
+    "N##N##M##",
+    "C##I##A#S",
+    "E##GEOJIT",
+    "N##I##H#A",
+    "D#ARONIAN",
+    "I##I####T",
+    "E#######O",
+    "SONIKA##N"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "INDORE",
+      "clue": "Ironed out differently, the city where Tamil Nadu's hoopsters did the double",
+      "topic": "sports",
+      "source": {
+        "title": "Intense prep, teamwork and collective effort behind Tamil Nadu women basket ball triumph",
+        "url": "https://www.newindianexpress.com/sport/2026/Dec/28/intense-prep-teamwork-and-collective-effort-behind-tamil-nadu-women-basket-ball-triumph",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "INCENDIES",
+      "clue": "Mind-bending film that the maker of phone game Iruvam hopes to emulate",
+      "topic": "entertainment",
+      "source": {
+        "title": "Manoj Annadurai on Iruvam: Varsha Bollamma was easily approachable",
+        "url": "https://www.cinemaexpress.com/tamil/interviews/2026/Dec/28/manoj-annadurai-on-iruvam-varsha-bollamma-was-easily-approachable",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "ONIGIRI",
+      "clue": "Triangular sort in a crisp dark jacket, often picked up before work in a Tokyo corner shop",
+      "topic": "other",
+      "source": {
+        "title": "How to use a Japanese konbini like a local",
+        "url": "https://www.indulgexpress.com/travel/2026/Dec/28/how-to-use-a-japanese-konbini-like-a-local",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "MAJHI",
+      "clue": "Surname that suggests a boatman, apt for a chief minister in river-sharing talks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mahanadi water dispute: HM Amit Shah chairs talks with Chhattisgarh, Odisha CMs",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/28/mahanadi-water-dispute-hm-amit-shah-chairs-talks-with-chhattisgarh-odisha-cms",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "STANTON",
+      "clue": "Obsessive fan plus a heavy weight: young actress yet to hear from her predecessor",
+      "topic": "entertainment",
+      "source": {
+        "title": "Emma Watson faces fan backlash over silence on new Hermione Granger",
+        "url": "https://www.cinemaexpress.com/english/news/2026/Dec/28/emma-watson-faces-fan-backlash-over-silence-on-new-hermione-granger",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "GEOJIT",
+      "clue": "Financial services firm whose Satish Menon expects Indian shares to run stronger in 2027",
+      "topic": "current_affairs",
+      "source": {
+        "title": "INTERVIEW | ‘Capital gains tax tweaks in Budget could bring back foreign investors’",
+        "url": "https://www.newindianexpress.com/business/2026/Dec/28/interview-capital-gains-tax-tweaks-in-budget-could-bring-back-foreign-investors",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "ARONIAN",
+      "clue": "Chess player who came sixth at the World Rapid won by India's Pranav",
+      "topic": "sports",
+      "source": {
+        "title": "Unbeaten Pranav pulls off stunning World Rapid triumph, follows Viswanathan Anand's footsteps",
+        "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/28/unbeaten-pranav-pulls-off-stunning-world-rapid-triumph-follows-viswanathan-anands-footsteps",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SONIKA",
+      "clue": "Housemate Dhanush calls a good friend amid the row after his Bigg Boss win",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 13 winner Dhanush Manjunath breaks silence on personal row: I will sort it out myself",
+        "url": "https://www.cinemaexpress.com/kannada/news/2026/Dec/28/bigg-boss-13-winner-dhanush-manjunath-breaks-silence-on-personal-row-i-will-sort-it-out-myself",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "INDORE"
+        },
+        {
+          "word": "1D",
+          "guess": "INCEPTION"
+        },
+        {
+          "word": "6A",
+          "guess": "ARONIAN"
+        },
+        {
+          "word": "5A",
+          "guess": "GEOJIT"
+        },
+        {
+          "word": "2D",
+          "guess": "ONIGIRI"
+        },
+        {
+          "word": "3D",
+          "guess": "MAJHI"
+        },
+        {
+          "word": "7A",
+          "guess": "MACHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "STANTON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "FRIEND"
+        },
+        {
+          "word": "4D",
+          "guess": "STANTON"
+        },
+        {
+          "word": "3D",
+          "guess": "MAJHI"
+        },
+        {
+          "word": "1D",
+          "guess": "INCENDIES"
+        },
+        {
+          "word": "2D",
+          "guess": "ONIGIRI"
+        },
+        {
+          "word": "7A",
+          "guess": "SONIKA"
+        },
+        {
+          "word": "5A",
+          "guess": "GEOJIT"
+        },
+        {
+          "word": "1A",
+          "guess": "INDORE"
+        },
+        {
+          "word": "6A",
+          "guess": "ARONIAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "INCEPTION"
+        },
+        {
+          "word": "5A",
+          "guess": "GEOJIT"
+        },
+        {
+          "word": "3D",
+          "guess": "MAJHI"
+        },
+        {
+          "word": "7A",
+          "guess": "MACHAN"
+        },
+        {
+          "word": "2D",
+          "guess": "ONIGIRI"
+        },
+        {
+          "word": "4D",
+          "guess": "STANTON"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

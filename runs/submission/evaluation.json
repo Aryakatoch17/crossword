@@ -1,0 +1,176 @@
+{
+  "results": {
+    "trained": {
+      "puzzles": [
+        {
+          "puzzle": "final-1",
+          "news_date": "2026-12-30",
+          "solved": {
+            "sports_fan": 5,
+            "entertainment_fan": 4,
+            "current_affairs_fan": 5
+          },
+          "forecast": {
+            "sports_fan": 5.8,
+            "entertainment_fan": 6.9,
+            "current_affairs_fan": 6.0
+          },
+          "mix": "1 with the answer in a headline, 7 only in an article; clue levels 2/5/1/0 (plain/story/sideways/insider); fame 0/1/7 (everyone/followers/this story only); topics sports 2, entertainment 2, current_affairs 2, other 2",
+          "replays": [
+            {
+              "sports_fan": 5,
+              "entertainment_fan": 4,
+              "current_affairs_fan": 5
+            }
+          ]
+        },
+        {
+          "puzzle": "final-2",
+          "news_date": "2026-12-31",
+          "solved": {
+            "sports_fan": 7,
+            "entertainment_fan": 6,
+            "current_affairs_fan": 7
+          },
+          "forecast": {
+            "sports_fan": 5.7,
+            "entertainment_fan": 6.7,
+            "current_affairs_fan": 5.8
+          },
+          "mix": "0 with the answer in a headline, 8 only in an article; clue levels 0/6/2/0 (plain/story/sideways/insider); fame 0/2/6 (everyone/followers/this story only); topics sports 2, entertainment 3, current_affairs 2, other 1",
+          "replays": [
+            {
+              "sports_fan": 6,
+              "entertainment_fan": 7,
+              "current_affairs_fan": 7
+            }
+          ]
+        },
+        {
+          "puzzle": "final-3",
+          "news_date": "2027-01-01",
+          "solved": {
+            "sports_fan": 5,
+            "entertainment_fan": 5,
+            "current_affairs_fan": 4
+          },
+          "forecast": {
+            "sports_fan": 5.6,
+            "entertainment_fan": 6.6,
+            "current_affairs_fan": 5.7
+          },
+          "mix": "0 with the answer in a headline, 8 only in an article; clue levels 1/5/2/0 (plain/story/sideways/insider); fame 0/1/7 (everyone/followers/this story only); topics sports 2, entertainment 2, current_affairs 2, other 2",
+          "replays": [
+            {
+              "sports_fan": 4,
+              "entertainment_fan": 5,
+              "current_affairs_fan": 4
+            }
+          ]
+        }
+      ],
+      "first_play": {
+        "on_target": "5/9",
+        "mean_words_off_target": 0.44
+      },
+      "all_plays": {
+        "on_target": "9/18",
+        "mean_words_off_target": 0.5
+      }
+    },
+    "untrained": {
+      "puzzles": [
+        {
+          "puzzle": "control-1",
+          "news_date": "2026-12-30",
+          "solved": {
+            "sports_fan": 8,
+            "entertainment_fan": 8,
+            "current_affairs_fan": 7
+          },
+          "forecast": {
+            "sports_fan": 5.5,
+            "entertainment_fan": 5.6,
+            "current_affairs_fan": 5.6
+          },
+          "mix": "4 with the answer in a headline, 4 only in an article; clue levels 2/3/1/2 (plain/story/sideways/insider); fame 2/4/2 (everyone/followers/this story only); topics sports 2, entertainment 2, current_affairs 2, other 2",
+          "replays": [
+            {
+              "sports_fan": 8,
+              "entertainment_fan": 8,
+              "current_affairs_fan": 7
+            }
+          ]
+        },
+        {
+          "puzzle": "control-2",
+          "news_date": "2026-12-31",
+          "solved": {
+            "sports_fan": 8,
+            "entertainment_fan": 8,
+            "current_affairs_fan": 7
+          },
+          "forecast": {
+            "sports_fan": 5.4,
+            "entertainment_fan": 5.4,
+            "current_affairs_fan": 5.5
+          },
+          "mix": "5 with the answer in a headline, 3 only in an article; clue levels 2/2/0/4 (plain/story/sideways/insider); fame 3/4/1 (everyone/followers/this story only); topics sports 2, entertainment 2, current_affairs 2, other 2",
+          "replays": [
+            {
+              "sports_fan": 8,
+              "entertainment_fan": 7,
+              "current_affairs_fan": 7
+            }
+          ]
+        },
+        {
+          "puzzle": "control-3",
+          "news_date": "2027-01-01",
+          "solved": {
+            "sports_fan": 5,
+            "entertainment_fan": 6,
+            "current_affairs_fan": 6
+          },
+          "forecast": {
+            "sports_fan": 5.5,
+            "entertainment_fan": 5.5,
+            "current_affairs_fan": 5.5
+          },
+          "mix": "3 with the answer in a headline, 5 only in an article; clue levels 3/2/1/2 (plain/story/sideways/insider); fame 4/0/4 (everyone/followers/this story only); topics sports 2, entertainment 2, current_affairs 3, other 1",
+          "replays": [
+            {
+              "sports_fan": 5,
+              "entertainment_fan": 6,
+              "current_affairs_fan": 6
+            }
+          ]
+        }
+      ],
+      "first_play": {
+        "on_target": "3/9",
+        "mean_words_off_target": 1.11
+      },
+      "all_plays": {
+        "on_target": "6/18",
+        "mean_words_off_target": 1.06
+      }
+    }
+  },
+  "models": {
+    "creator": "claude-opus-5-6",
+    "player": "claude-haiku-5-5"
+  },
+  "usage": {
+    "claude-opus-5-6": {
+      "calls": 77,
+      "usd": 7.9769,
+      "seconds": 720.6
+    },
+    "claude-haiku-5-5": {
+      "calls": 414,
+      "usd": 1.0166,
+      "seconds": 1434.1
+    }
+  }
+}

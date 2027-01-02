@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##SURI###",
+    "G#A###K#J",
+    "U#R#P#I#A",
+    "THAROOR#M",
+    "E#N#N#T#I",
+    "R#G#M#I#E",
+    "R#I#U#P#S",
+    "E###D#U#O",
+    "S#GHIBRAN"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "SURI",
+      "clue": "Comicstaan is returning for a special edition; this comedian won its first season",
+      "topic": "entertainment",
+      "source": {
+        "title": "Prime Video announces special edition of Comicstaan",
+        "url": "https://www.newindianexpress.com/entertainment/2026/Dec/29/ottnews2026dec28prime-video-announces-special-edition-of-comicstaan",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "SARANGI",
+      "clue": "Murad Ali Khan will play this instrument beside Anindo Chatterjee's tabla at Delhi's Rivaayat festival",
+      "topic": "other",
+      "source": {
+        "title": "In Perfect Harmony",
+        "url": "https://www.newindianexpress.com/cities/delhi/2026/Dec/29/in-perfect-harmony-2",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "GUTERRES",
+      "clue": "After the US strike on a Cuban shipyard, this UN figure urged restraint",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US faces criticism at UN over Cuba strike but Security Council takes no action",
+        "url": "https://www.newindianexpress.com/world/2026/Dec/29/us-faces-criticism-at-un-over-cuba-strike-but-security-council-takes-no-action",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "KIRTIPUR",
+      "clue": "India's U-19 women open their World Cup against the West Indies in this Nepalese place",
+      "topic": "sports",
+      "source": {
+        "title": "Ahead of U-19 Women's World Cup, Bhavika Ahire to lead India against South Africa",
+        "url": "https://www.newindianexpress.com/sport/2026/Dec/29/ahead-of-u-19-womens-world-cup-bhavika-ahire-to-lead-india-against-south-africa",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "JAMIESON",
+      "clue": "New Zealand bowler who removed both Australian openers, Weatherald and Head, in Melbourne",
+      "topic": "sports",
+      "source": {
+        "title": "Australia 157-3, lead by 11, in battle to save New Zealand series",
+        "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/29/australia-157-3-lead-by-11-in-battle-to-save-new-zealand-series",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "PONMUDI",
+      "clue": "Nifty slid on expiry day, and this Enrich Money CEO flagged 25,400 as the hurdle",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian markets end lower on Tuesday amid weakness in bank stocks, derivatives expiry",
+        "url": "https://www.newindianexpress.com/business/2026/Dec/29/indian-markets-end-lower-on-tuesday-amid-weakness-in-bank-stocks-derivatives-expiry",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "THAROOR",
+      "clue": "As Congress slammed the US strikes on Havana, this MP backed Delhi's call for restraint",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress calls US strikes on Cuba 'unjustifiable'; cites risk of wider conflict",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/29/congress-calls-us-strikes-on-cuba-unjustifiable-cites-risk-of-wider-conflict-2",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "GHIBRAN",
+      "clue": "Composer Vaibodha's first name; he is scoring the Tamil film Pathu Naal Raja",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sathish-Aadi Saikumar's Pathu Naal Raja gets release date",
+        "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/29/sathish-aadi-saikumars-pathu-naal-raja-gets-release-date",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KIRTIPUR"
+        },
+        {
+          "word": "4D",
+          "guess": "JAMIESON"
+        },
+        {
+          "word": "2D",
+          "guess": "GUTERRES"
+        },
+        {
+          "word": "6A",
+          "guess": "THAROOR"
+        },
+        {
+          "word": "1D",
+          "guess": "SARANGI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "COUNTER"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "GHIBRAN"
+        },
+        {
+          "word": "1A",
+          "guess": "SURI"
+        },
+        {
+          "word": "6A",
+          "guess": "THAROOR"
+        },
+        {
+          "word": "1D",
+          "guess": "SARANGI"
+        },
+        {
+          "word": "2D",
+          "guess": "GUTERRES"
+        },
+        {
+          "word": "3D",
+          "guess": "KIRTIPUR"
+        },
+        {
+          "word": "4D",
+          "guess": "JAMIESON"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GUTERRES"
+        },
+        {
+          "word": "6A",
+          "guess": "THAROOR"
+        },
+        {
+          "word": "5D",
+          "guess": "PONMUDI"
+        },
+        {
+          "word": "3D",
+          "guess": "KIRTIPUR"
+        },
+        {
+          "word": "1D",
+          "guess": "SARANGI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "JAMIESON"
+        },
+        {
+          "word": "7A",
+          "guess": "GHIBRAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

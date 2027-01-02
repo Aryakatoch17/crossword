@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "control-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#PIPERS##",
+    "#####E##K",
+    "#SENSEX#R",
+    "#####L##I",
+    "DHANUSH#L",
+    "U#S#####L",
+    "N#S#####I",
+    "E#AVOCADO",
+    "##M#####N"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "PIPERS",
+      "clue": "Olympic bronze medallist Sukhjeet Singh has left the Bengal Tigers for this musical-sounding team",
+      "topic": "sports",
+      "source": {
+        "title": "Sukhjeet ready for fresh challenge after Paris Olympics bronze",
+        "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/30/sukhjeet-ready-for-fresh-challenge-after-paris-olympics-bronze",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "REELS",
+      "clue": "Instagram format where animated Google Maps travel recaps of 2026 are trending",
+      "topic": "other",
+      "source": {
+        "title": "Google Maps timeline 2026: How to create your own travel wrapped video for Instagram",
+        "url": "https://www.indulgexpress.com/travel/2026/Dec/30/google-maps-timeline-2026-how-to-create-your-own-travel-wrapped-video-for-instagram",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "KRILLION",
+      "clue": "Tiny sea creature meets huge made-up number in a quiz where rare answers take you deeper",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What is Krillion? The free trivia game by an anonymous 23-year-old that punishes obvious answers",
+        "url": "https://www.indulgexpress.com/gadgets/2026/Dec/30/what-is-krillion-the-free-trivia-game-by-an-anonymous-23-year-old-that-punishes-obvious-answers",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "SENSEX",
+      "clue": "It shed 623 points on Wednesday as a weak rupee weighed on this Mumbai market index",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Slowing consumption growth, weakening rupee drag Indian markets on Wednesday",
+        "url": "https://www.newindianexpress.com/business/2026/Dec/30/slowing-consumption-growth-weakening-rupee-drag-indian-markets-on-wednesday",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DHANUSH",
+      "clue": "Actor whose elder brother, a Tamil director, declared his divorce \"done and dusted\" on X",
+      "topic": "entertainment",
+      "source": {
+        "title": "Selvaraghavan confirms divorce from wife Gitanjali after months of speculation: ‘Divorce was the only option’",
+        "url": "https://www.indulgexpress.com/entertainment/celebs/2026/Dec/30/selvaraghavan-confirms-divorce-from-wife-gitanjali-after-months-of-speculation-divorce-was-the-only-option",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "DUNE",
+      "clue": "Sandy hill, or the sci-fi saga whose Part Three got its China release after all",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune: Part Three set to release in China after weeks of uncertainty",
+        "url": "https://www.cinemaexpress.com/english/news/2026/Dec/30/dune-part-three-set-to-release-in-china-after-weeks-of-uncertainty",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "ASSAM",
+      "clue": "Tea-growing Indian state whose women's hockey captain may quit over money troubles",
+      "topic": "sports",
+      "source": {
+        "title": "Assam women hockey team captain to quit sport due to financial constraints",
+        "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/30/assam-women-hockey-team-captain-to-quit-sport-due-to-financial-constraints",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "AVOCADO",
+      "clue": "An LA hair colourist microwaved this green fruit, then froze it with aloe vera into a shampoo comb",
+      "topic": "other",
+      "source": {
+        "title": "LA beauty guru makes natural shampoo bar comb with aloe vera and avocado. Watch!",
+        "url": "https://www.indulgexpress.com/msociety/2026/Dec/30/la-beauty-guru-makes-natural-shampoo-bar-comb-with-aloe-vera-and-avocado-watch",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "6D",
+          "guess": "ASSAM"
+        },
+        {
+          "word": "1A",
+          "guess": "PIPERS"
+        },
+        {
+          "word": "4A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "5A",
+          "guess": "DHANUSH"
+        },
+        {
+          "word": "7A",
+          "guess": "AVOCADO"
+        },
+        {
+          "word": "2D",
+          "guess": "REELS"
+        },
+        {
+          "word": "3D",
+          "guess": "KRILLION"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "AVOCADO"
+        },
+        {
+          "word": "5A",
+          "guess": "DHANUSH"
+        },
+        {
+          "word": "6D",
+          "guess": "ASSAM"
+        },
+        {
+          "word": "4A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "5D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "2D",
+          "guess": "REELS"
+        },
+        {
+          "word": "3D",
+          "guess": "KRILLION"
+        },
+        {
+          "word": "1A",
+          "guess": "PIPERS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KRILLION"
+        },
+        {
+          "word": "5A",
+          "guess": "DHANUSH"
+        },
+        {
+          "word": "2D",
+          "guess": "REELS"
+        },
+        {
+          "word": "4A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "7A",
+          "guess": "AVOCADO"
+        },
+        {
+          "word": "5D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "6D",
+          "guess": "ASSAM"
+        },
+        {
+          "word": "1A",
+          "guess": "CHOIRS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

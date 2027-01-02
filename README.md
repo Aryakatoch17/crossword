@@ -16,9 +16,12 @@ Python 3.11+. News needs no key. For the models, use either:
 
 - **Anthropic API:** `pip install -r requirements.txt`, then `ant auth login` or set `ANTHROPIC_API_KEY`
   (ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart) and set `CROSSWORD_LLM=sdk`
-- **Claude Code:** a signed-in `claude` command. Nothing to install. This is used when no API key is set.
+- **Claude Code:** a signed-in `claude` command. Nothing to install. This is used when no API key is set,
+  and it is what the submitted run used. The API route is written but has not been run end to end.
 
 Useful flags: `--end 2026-12-31` fixes the last news day, `--no-control` skips the control, `--out DIR`.
+
+The submitted run is in `runs/submission/`. The write-up is `ONE_PAGER.md`.
 
 ## Output, in `runs/<time>/`
 
@@ -56,5 +59,5 @@ python -m unittest discover -s tests
 ```
 
 ```bash
-python check_puzzle.py runs/*/final/*.json
+python check_puzzle.py runs/submission/final/*.json
 ```

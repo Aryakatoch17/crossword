@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#####S###",
+    "UGANDA###",
+    "##U##TUDU",
+    "##R##H#A#",
+    "#MALTI#I#",
+    "#B#####M#",
+    "#U##KOMAL",
+    "#N#####R#",
+    "#A#####Y#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SATHI",
+      "clue": "Hindi companion found after Bithiri, who helped Priyadarshi prepare for a KCR-inspired role",
+      "topic": "entertainment",
+      "source": {
+        "title": "Priyadarshi: I am an actor, and I want to play all kinds of roles",
+        "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/31/teluguinterviews2026dec30priyadarshi-i-am-an-actor-and-i-want-to-play-all-kinds-of-roles",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "UGANDA",
+      "clue": "Bank of India halted mobile banking at its arm in this African nation after an intrusion attempt",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cyber threat: After SBI and BoI, ICICI Bank faces an outage, internet banking, mobile app down",
+        "url": "https://www.newindianexpress.com/business/2026/Dec/31/cyber-threat-after-sbi-and-boi-icici-bank-faces-an-outage-internet-banking-mobile-app-down",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "AURA",
+      "clue": "Diljit's world tour, ending its 2026 run in Ludhiana, shares its name with a personal glow",
+      "topic": "entertainment",
+      "source": {
+        "title": "Diljit Dosanjh hugs his mother at their Ludhiana home before closing his 2026 tour on New Year’s Eve",
+        "url": "https://www.indulgexpress.com/entertainment/celebs/2026/Dec/31/diljit-dosanjh-hugs-his-mother-at-their-ludhiana-home-before-closing-his-2026-tour-on-new-years-eve",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "TUDU",
+      "clue": "Jharkhand villagers bridged a stream themselves, as Vinod explained: his surname",
+      "topic": "current_affairs",
+      "source": {
+        "title": "No road, no ambulance access: Jharkhand villagers build makeshift bridge through ‘shramdaan’",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/31/no-road-no-ambulance-access-jharkhand-villagers-build-makeshift-bridge-through-shramdaan",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "DAIMARY",
+      "clue": "Assam sports minister Biswajit, who said hockey captain Sumitra could carry on at SAI Kokrajhar",
+      "topic": "sports",
+      "source": {
+        "title": "After assurance of help, Assam's Sumitra says she can pursue hockey",
+        "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/31/after-assurance-of-help-assams-sumitra-says-she-can-pursue-hockey",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "MALTI",
+      "clue": "Fragrant Indian creeper sharing its name with a little Jonas on holiday in Los Cabos",
+      "topic": "entertainment",
+      "source": {
+        "title": "Priyanka Chopra and Nick Jonas soak up the Los Cabos sun",
+        "url": "https://www.indulgexpress.com/entertainment/celebs/2026/Dec/31/priyanka-chopra-and-nick-jonas-soak-up-the-los-cabos-sun",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "MBUNA",
+      "clue": "Snorkellers at Lake Malawi's Cape Maclear come face to face with these rock-dwelling cichlids",
+      "topic": "other",
+      "source": {
+        "title": "Lake Malawi, Africa's inland sea of sandy beaches and freshwater wonders",
+        "url": "https://www.indulgexpress.com/travel/2026/Dec/31/lake-malawi-africas-inland-sea-of-sandy-beaches-and-freshwater-wonders",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "KOMAL",
+      "clue": "First name of Dalal, sparring partner to India's world champion wrestler Manisha",
+      "topic": "sports",
+      "source": {
+        "title": "Target 2028 Olympics with pure and clear intention: World champion Manisha",
+        "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/31/target-2028-olympics-with-pure-and-clear-intention-world-champion-manisha",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "KOMAL"
+        },
+        {
+          "word": "6D",
+          "guess": "MBUNA"
+        },
+        {
+          "word": "6A",
+          "guess": "MALTI"
+        },
+        {
+          "word": "3D",
+          "guess": "AURA"
+        },
+        {
+          "word": "5D",
+          "guess": "DAIMARY"
+        },
+        {
+          "word": "2A",
+          "guess": "UGANDA"
+        },
+        {
+          "word": "1D",
+          "guess": "SATHI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "AURA"
+        },
+        {
+          "word": "1D",
+          "guess": "SATHI"
+        },
+        {
+          "word": "6D",
+          "guess": "MBUNA"
+        },
+        {
+          "word": "2A",
+          "guess": "UGANDA"
+        },
+        {
+          "word": "6A",
+          "guess": "MALTI"
+        },
+        {
+          "word": "5D",
+          "guess": "DAIMARY"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "SONAM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "AURA"
+        },
+        {
+          "word": "4A",
+          "guess": "TUDU"
+        },
+        {
+          "word": "2A",
+          "guess": "UGANDA"
+        },
+        {
+          "word": "6A",
+          "guess": "MALTI"
+        },
+        {
+          "word": "6D",
+          "guess": "MBUNA"
+        },
+        {
+          "word": "1D",
+          "guess": "SATHI"
+        },
+        {
+          "word": "5D",
+          "guess": "DAIMARY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

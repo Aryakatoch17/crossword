@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "control-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "PETRAPOLE",
+    "##E######",
+    "##W###J##",
+    "S#O###U##",
+    "T#LIJOMOL",
+    "I#D###A#O",
+    "CHESS#N#A",
+    "K#####J#N",
+    "Y###DHIR#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "PETRAPOLE",
+      "clue": "Hasina's failed bid to cross into Bangladesh ended with a return to this West Bengal land port",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India condemns Pakistan over 'baseless' allegations on facilitating Hasina's return bid",
+        "url": "https://www.newindianexpress.com/india/2027/Jan/01/india-condemns-pakistan-over-baseless-allegations-on-facilitating-hasinas-return-bid",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "TEWOLDE",
+      "clue": "Air India's CEO, by first name, who told Maharaja Club flyers there's 'much to accomplish'",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Air India has made meaningful improvements in customer experience; still much to accomplish: CEO",
+        "url": "https://www.newindianexpress.com/business/2027/Jan/01/air-india-has-made-meaningful-improvements-in-customer-experience-still-much-to-accomplish-ceo",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "JUMANJI",
+      "clue": "Game-world film series whose Open World sequel stars Dwayne Johnson and Kevin Hart",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jumanji: Open World Movie Review: Joyless slop with sporadic laughs",
+        "url": "https://www.cinemaexpress.com/english/review/2027/Jan/01/jumanji-open-world-movie-review-joyless-slop-with-sporadic-laughs",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "STICKY",
+      "clue": "Thailand aimed for greener New Year fireworks, using rice with this clingy quality",
+      "topic": "other",
+      "source": {
+        "title": "Thailand’s ingenious use of sticky rice to combat pollution from New Year’s fireworks",
+        "url": "https://www.indulgexpress.com/msociety/2027/Jan/01/thailands-ingenious-use-of-sticky-rice-to-combat-pollution-from-new-years-fireworks",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "LIJOMOL",
+      "clue": "Actor revealed as a Muslim woman in the first look at Revathy's 150th film, Life",
+      "topic": "entertainment",
+      "source": {
+        "title": "First look at Revathy-starrer Life unveiled",
+        "url": "https://www.cinemaexpress.com/tamil/news/2027/Jan/01/first-look-at-revathy-starrer-life-unveiled",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "LOAN",
+      "clue": "Money a bank gives you to be repaid, like ADB's $139.55 million for Puducherry",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ADB signs $139.55 million loan to improve urban infra in Puducherry",
+        "url": "https://www.newindianexpress.com/india/2027/Jan/01/adb-signs-13955-million-loan-to-improve-urban-infra-in-puducherry-2",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CHESS",
+      "clue": "Board game of kings and pawns in which Pranav Venkatesh is now world rapid champion",
+      "topic": "sports",
+      "source": {
+        "title": "World rapid champ Pranav on self-learning, playing against top players and more",
+        "url": "https://www.newindianexpress.com/sport/sports-news/2027/Jan/01/world-rapid-champ-pranav-on-self-learning-playing-against-top-players-and-more",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "DHIR",
+      "clue": "Sounds like a precious all-rounder: Naman, who's edging past Washington",
+      "topic": "sports",
+      "source": {
+        "title": "New Year, new challenge: ODIs in focus as India look to solve World Cup puzzle",
+        "url": "https://www.newindianexpress.com/sport/cricket/2027/Jan/01/new-year-new-challenge-odis-in-focus-as-india-look-to-solve-world-cup-puzzle",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PETRAPOLE"
+        },
+        {
+          "word": "3D",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "7A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "6D",
+          "guess": "LOAN"
+        },
+        {
+          "word": "4D",
+          "guess": "STICKY"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "4D",
+          "guess": "STICKY"
+        },
+        {
+          "word": "5A",
+          "guess": "LIJOMOL"
+        },
+        {
+          "word": "7A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "6D",
+          "guess": "LOAN"
+        },
+        {
+          "word": "1A",
+          "guess": "PETRAPOLE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PETRAPOLE"
+        },
+        {
+          "word": "2D",
+          "guess": "TEWOLDE"
+        },
+        {
+          "word": "3D",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "4D",
+          "guess": "STICKY"
+        },
+        {
+          "word": "6D",
+          "guess": "LOAN"
+        },
+        {
+          "word": "7A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

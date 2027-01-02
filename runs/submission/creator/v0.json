@@ -1,0 +1,12 @@
+{
+  "version": 0,
+  "observations": [],
+  "lessons": [],
+  "ask": {
+    "everyone": 6,
+    "followers": 6,
+    "story": 6
+  },
+  "misses": [],
+  "solved": []
+}

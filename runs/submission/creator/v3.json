@@ -1,0 +1,702 @@
+{
+  "version": 3,
+  "observations": [
+    {
+      "round": 1,
+      "persona": "sports_fan",
+      "access": "headline",
+      "fame": 2,
+      "level": 2,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "sports_fan",
+      "access": "headline",
+      "fame": 1,
+      "level": 4,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "sports_fan",
+      "access": "hidden",
+      "fame": 1,
+      "level": 4,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "sports_fan",
+      "access": "hidden",
+      "fame": 3,
+      "level": 1,
+      "known": 0.17,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "sports_fan",
+      "access": "headline",
+      "fame": 2,
+      "level": 1,
+      "known": 0.25,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "sports_fan",
+      "access": "hidden",
+      "fame": 3,
+      "level": 2,
+      "known": 0.25,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "sports_fan",
+      "access": "hidden",
+      "fame": 2,
+      "level": 4,
+      "known": 0.22,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "sports_fan",
+      "access": "hidden",
+      "fame": 2,
+      "level": 1,
+      "known": 0.33,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "entertainment_fan",
+      "access": "article",
+      "fame": 1,
+      "level": 4,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "entertainment_fan",
+      "access": "article",
+      "fame": 3,
+      "level": 1,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "entertainment_fan",
+      "access": "headline",
+      "fame": 2,
+      "level": 2,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "entertainment_fan",
+      "access": "hidden",
+      "fame": 2,
+      "level": 4,
+      "known": 0.11,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "entertainment_fan",
+      "access": "headline",
+      "fame": 2,
+      "level": 1,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "entertainment_fan",
+      "access": "hidden",
+      "fame": 3,
+      "level": 2,
+      "known": 0.25,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "entertainment_fan",
+      "access": "headline",
+      "fame": 1,
+      "level": 4,
+      "known": 0.38,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "entertainment_fan",
+      "access": "hidden",
+      "fame": 2,
+      "level": 1,
+      "known": 0.33,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "current_affairs_fan",
+      "access": "headline",
+      "fame": 2,
+      "level": 2,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "current_affairs_fan",
+      "access": "hidden",
+      "fame": 3,
+      "level": 1,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "current_affairs_fan",
+      "access": "article",
+      "fame": 3,
+      "level": 2,
+      "known": 0.25,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "current_affairs_fan",
+      "access": "article",
+      "fame": 2,
+      "level": 4,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "current_affairs_fan",
+      "access": "headline",
+      "fame": 2,
+      "level": 1,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "current_affairs_fan",
+      "access": "headline",
+      "fame": 1,
+      "level": 4,
+      "known": 0.38,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "current_affairs_fan",
+      "access": "hidden",
+      "fame": 1,
+      "level": 4,
+      "known": 0.25,
+      "solved": 1
+    },
+    {
+      "round": 1,
+      "persona": "current_affairs_fan",
+      "access": "hidden",
+      "fame": 2,
+      "level": 1,
+      "known": 0.33,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "sports_fan",
+      "access": "article",
+      "fame": 3,
+      "level": 3,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "sports_fan",
+      "access": "headline",
+      "fame": 3,
+      "level": 2,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "sports_fan",
+      "access": "article",
+      "fame": 1,
+      "level": 2,
+      "known": 0.25,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "sports_fan",
+      "access": "headline",
+      "fame": 3,
+      "level": 4,
+      "known": 0.14,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "sports_fan",
+      "access": "hidden",
+      "fame": 1,
+      "level": 1,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "sports_fan",
+      "access": "hidden",
+      "fame": 3,
+      "level": 4,
+      "known": 0.33,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "sports_fan",
+      "access": "hidden",
+      "fame": 2,
+      "level": 2,
+      "known": 0.17,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "sports_fan",
+      "access": "hidden",
+      "fame": 1,
+      "level": 3,
+      "known": 0.4,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "entertainment_fan",
+      "access": "headline",
+      "fame": 3,
+      "level": 2,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "entertainment_fan",
+      "access": "article",
+      "fame": 1,
+      "level": 1,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "entertainment_fan",
+      "access": "article",
+      "fame": 2,
+      "level": 2,
+      "known": 0.17,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "entertainment_fan",
+      "access": "headline",
+      "fame": 3,
+      "level": 4,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "entertainment_fan",
+      "access": "hidden",
+      "fame": 3,
+      "level": 4,
+      "known": 0.17,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "entertainment_fan",
+      "access": "hidden",
+      "fame": 3,
+      "level": 3,
+      "known": 0.14,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "entertainment_fan",
+      "access": "hidden",
+      "fame": 1,
+      "level": 3,
+      "known": 0.4,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "entertainment_fan",
+      "access": "hidden",
+      "fame": 1,
+      "level": 2,
+      "known": 0.5,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "current_affairs_fan",
+      "access": "hidden",
+      "fame": 2,
+      "level": 2,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "current_affairs_fan",
+      "access": "article",
+      "fame": 3,
+      "level": 4,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "current_affairs_fan",
+      "access": "article",
+      "fame": 1,
+      "level": 3,
+      "known": 0.2,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "current_affairs_fan",
+      "access": "hidden",
+      "fame": 1,
+      "level": 1,
+      "known": 0.17,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "current_affairs_fan",
+      "access": "headline",
+      "fame": 3,
+      "level": 2,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "current_affairs_fan",
+      "access": "headline",
+      "fame": 3,
+      "level": 4,
+      "known": 0.14,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "current_affairs_fan",
+      "access": "hidden",
+      "fame": 1,
+      "level": 2,
+      "known": 0.5,
+      "solved": 1
+    },
+    {
+      "round": 2,
+      "persona": "current_affairs_fan",
+      "access": "hidden",
+      "fame": 3,
+      "level": 3,
+      "known": 0.29,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "sports_fan",
+      "access": "article",
+      "fame": 2,
+      "level": 4,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "sports_fan",
+      "access": "headline",
+      "fame": 2,
+      "level": 3,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "sports_fan",
+      "access": "hidden",
+      "fame": 2,
+      "level": 1,
+      "known": 0.33,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "sports_fan",
+      "access": "hidden",
+      "fame": 3,
+      "level": 2,
+      "known": 0.17,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "sports_fan",
+      "access": "hidden",
+      "fame": 2,
+      "level": 3,
+      "known": 0.4,
+      "solved": 0
+    },
+    {
+      "round": 3,
+      "persona": "sports_fan",
+      "access": "hidden",
+      "fame": 1,
+      "level": 4,
+      "known": 0.14,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "sports_fan",
+      "access": "headline",
+      "fame": 1,
+      "level": 2,
+      "known": 0.17,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "sports_fan",
+      "access": "headline",
+      "fame": 3,
+      "level": 1,
+      "known": 0.2,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "entertainment_fan",
+      "access": "article",
+      "fame": 2,
+      "level": 1,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "entertainment_fan",
+      "access": "article",
+      "fame": 2,
+      "level": 3,
+      "known": 0.2,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "entertainment_fan",
+      "access": "headline",
+      "fame": 1,
+      "level": 2,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "entertainment_fan",
+      "access": "hidden",
+      "fame": 1,
+      "level": 4,
+      "known": 0.29,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "entertainment_fan",
+      "access": "headline",
+      "fame": 2,
+      "level": 3,
+      "known": 0.33,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "entertainment_fan",
+      "access": "hidden",
+      "fame": 3,
+      "level": 2,
+      "known": 0.17,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "entertainment_fan",
+      "access": "hidden",
+      "fame": 2,
+      "level": 4,
+      "known": 0.25,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "entertainment_fan",
+      "access": "headline",
+      "fame": 3,
+      "level": 1,
+      "known": 0.2,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "current_affairs_fan",
+      "access": "article",
+      "fame": 3,
+      "level": 2,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "current_affairs_fan",
+      "access": "article",
+      "fame": 1,
+      "level": 4,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "current_affairs_fan",
+      "access": "hidden",
+      "fame": 2,
+      "level": 1,
+      "known": 0.17,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "current_affairs_fan",
+      "access": "headline",
+      "fame": 2,
+      "level": 3,
+      "known": 0.33,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "current_affairs_fan",
+      "access": "headline",
+      "fame": 1,
+      "level": 2,
+      "known": 0.17,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "current_affairs_fan",
+      "access": "headline",
+      "fame": 3,
+      "level": 1,
+      "known": 0.0,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "current_affairs_fan",
+      "access": "hidden",
+      "fame": 2,
+      "level": 4,
+      "known": 0.5,
+      "solved": 1
+    },
+    {
+      "round": 3,
+      "persona": "current_affairs_fan",
+      "access": "hidden",
+      "fame": 2,
+      "level": 3,
+      "known": 0.4,
+      "solved": 0
+    }
+  ],
+  "lessons": [
+    {
+      "applies_to": "clue_writing",
+      "text": "In insider clues, give only one identifying detail from the story, plus the kind of answer wanted; never stack opponent, title, place and date together."
+    },
+    {
+      "applies_to": "clue_writing",
+      "text": "Above the plain level, do not pair a full dictionary definition with a news hook; use one fair route to the answer, and keep double routes for plain clues."
+    },
+    {
+      "applies_to": "word_choice",
+      "text": "For insider slots, prefer names or terms found only in the article body that cannot be recalled from general knowledge or completed from a famous partner's name."
+    },
+    {
+      "applies_to": "clue_writing",
+      "text": "Above the plain level, do not supply the answer's first name, film or team alongside their role; describe the person or thing by one action reported in the story."
+    },
+    {
+      "applies_to": "clue_writing",
+      "text": "In insider clues, never add wordplay, idioms or synonyms that spell out the answer beside the story fact; the story fact alone should be the route."
+    },
+    {
+      "applies_to": "word_choice",
+      "text": "For harder slots, choose body-only answers with several plausible rivals of the same type and length, so general knowledge and a few crossing letters do not settle them."
+    },
+    {
+      "applies_to": "clue_writing",
+      "text": "Above the plain level, do not describe the answer by a category with only one well-known member; name a broader type and let the reported event identify it."
+    },
+    {
+      "applies_to": "word_choice",
+      "text": "For harder slots, avoid answers from small closed sets, such as number words or familiar host cities, because the type alone plus a letter or two gives them away."
+    }
+  ],
+  "ask": {
+    "everyone": 2,
+    "followers": 6,
+    "story": 10
+  },
+  "misses": [
+    2.62,
+    0.12,
+    -0.64
+  ],
+  "solved": [
+    8.0,
+    8.0,
+    7.33
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "design": {
+    "candidates": 64,
+    "creator_version": 0,
+    "raw_forecast": {
+      "sports_fan": 5.49,
+      "entertainment_fan": 5.58,
+      "current_affairs_fan": 5.58
+    },
+    "forecast": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.6,
+      "current_affairs_fan": 5.6
+    },
+    "words": {
+      "1A": {
+        "answer": "PIPERS",
+        "level": 2,
+        "in_headline": false,
+        "fame": 1,
+        "topic": "sports"
+      },
+      "2D": {
+        "answer": "REELS",
+        "level": 4,
+        "in_headline": false,
+        "fame": 2,
+        "topic": "other"
+      },
+      "3D": {
+        "answer": "KRILLION",
+        "level": 3,
+        "in_headline": true,
+        "fame": 1,
+        "topic": "current_affairs"
+      },
+      "4A": {
+        "answer": "SENSEX",
+        "level": 2,
+        "in_headline": false,
+        "fame": 2,
+        "topic": "current_affairs"
+      },
+      "5A": {
+        "answer": "DHANUSH",
+        "level": 4,
+        "in_headline": false,
+        "fame": 2,
+        "topic": "entertainment"
+      },
+      "5D": {
+        "answer": "DUNE",
+        "level": 1,
+        "in_headline": true,
+        "fame": 3,
+        "topic": "entertainment"
+      },
+      "6D": {
+        "answer": "ASSAM",
+        "level": 1,
+        "in_headline": true,
+        "fame": 2,
+        "topic": "sports"
+      },
+      "7A": {
+        "answer": "AVOCADO",
+        "level": 2,
+        "in_headline": true,
+        "fame": 3,
+        "topic": "other"
+      }
+    }
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "5D",
+        "letters_known": "____",
+        "guess": "DUNE",
+        "correct": true
+      },
+      {
+        "word": "6D",
+        "letters_known": "_____",
+        "guess": "ASSAM",
+        "correct": true
+      },
+      {
+        "word": "1A",
+        "letters_known": "______",
+        "guess": "PIPERS",
+        "correct": true
+      },
+      {
+        "word": "4A",
+        "letters_known": "______",
+        "guess": "SENSEX",
+        "correct": true
+      },
+      {
+        "word": "5A",
+        "letters_known": "D_A____",
+        "guess": "DHANUSH",
+        "correct": true
+      },
+      {
+        "word": "7A",
+        "letters_known": "A______",
+        "guess": "AVOCADO",
+        "correct": true
+      },
+      {
+        "word": "2D",
+        "letters_known": "R_E_S",
+        "guess": "REELS",
+        "correct": true
+      },
+      {
+        "word": "3D",
+        "letters_known": "______O_",
+        "guess": "KRILLION",
+        "correct": true
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "7A",
+        "letters_known": "_______",
+        "guess": "AVOCADO",
+        "correct": true
+      },
+      {
+        "word": "5A",
+        "letters_known": "_______",
+        "guess": "DHANUSH",
+        "correct": true
+      },
+      {
+        "word": "6D",
+        "letters_known": "A__A_",
+        "guess": "ASSAM",
+        "correct": true
+      },
+      {
+        "word": "4A",
+        "letters_known": "______",
+        "guess": "SENSEX",
+        "correct": true
+      },
+      {
+        "word": "5D",
+        "letters_known": "D___",
+        "guess": "DUNE",
+        "correct": true
+      },
+      {
+        "word": "2D",
+        "letters_known": "__E_S",
+        "guess": "REELS",
+        "correct": true
+      },
+      {
+        "word": "3D",
+        "letters_known": "______O_",
+        "guess": "KRILLION",
+        "correct": true
+      },
+      {
+        "word": "1A",
+        "letters_known": "____R_",
+        "guess": "PIPERS",
+        "correct": true
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "3D",
+        "letters_known": "________",
+        "guess": "KRILLION",
+        "correct": true
+      },
+      {
+        "word": "5A",
+        "letters_known": "_______",
+        "guess": "DHANUSH",
+        "correct": true
+      },
+      {
+        "word": "2D",
+        "letters_known": "____S",
+        "guess": "REELS",
+        "correct": true
+      },
+      {
+        "word": "4A",
+        "letters_known": "____E_",
+        "guess": "SENSEX",
+        "correct": true
+      },
+      {
+        "word": "7A",
+        "letters_known": "______O",
+        "guess": "AVOCADO",
+        "correct": true
+      },
+      {
+        "word": "5D",
+        "letters_known": "D___",
+        "guess": "DUNE",
+        "correct": true
+      },
+      {
+        "word": "6D",
+        "letters_known": "A__A_",
+        "guess": "ASSAM",
+        "correct": true
+      },
+      {
+        "word": "1A",
+        "letters_known": "____R_",
+        "guess": "CHOIRS",
+        "correct": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-26",
+  "grid": [
+    "PETERS###",
+    "O########",
+    "N##G##V##",
+    "G##L#BALK",
+    "AMMAR#M#I",
+    "L##S##P#N",
+    "###G##I#G",
+    "##COVERT#",
+    "###W##E##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "PETERS",
+      "clue": "Fizzles (out), or Charlie, the TV star Scott Caan plays in the new Cliff Booth film",
+      "topic": "entertainment",
+      "source": {
+        "title": "Scott Caan found it unreal that Quentin Tarantino watched Hawaii Five-0 while writing The further mis-adventures of Cliff Booth",
+        "url": "https://www.cinemaexpress.com/english/news/2026/Dec/26/scott-caan-found-it-unreal-that-quentin-tarantino-watched-hawaii-five-0-while-writing-the-further-mis-adventures-of-cliff-booth",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "PONGAL",
+      "clue": "Vijay Sethupathi's Pocket Novel is due in cinemas for this January festival",
+      "topic": "entertainment",
+      "source": {
+        "title": "Malavika Mohanan reveals she plays mother of 5-year-old in Pocket Novel; Read details",
+        "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/26/malavika-mohanan-reveals-she-plays-mother-of-5-year-old-in-pocket-novel-read-details",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "GLASGOW",
+      "clue": "City whose 'kiss' is a headbutt, though India's boxers left it with seven golds",
+      "topic": "sports",
+      "source": {
+        "title": "In 2026 | Indian boxers deliver inside ring, while administrators stumble outside",
+        "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/26/in-2026-indian-boxers-deliver-inside-ring-while-administrators-stumble-outside",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "VAMPIRE",
+      "clue": "Creature whose genre of novel landed a Mexican author in court, until the case was dropped",
+      "topic": "other",
+      "source": {
+        "title": "Should a vampire novel put an author on trial? Mexico drops charges against writer after free speech outcry",
+        "url": "https://www.indulgexpress.com/msociety/2026/Dec/26/should-a-vampire-novel-put-an-author-on-trial-mexico-drops-charges-against-writer-after-free-speech-outcry",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "BALK",
+      "clue": "Manpreet Singh is counting on this Dutchman, Lars, to shore up Tamil Nadu Strikers' defence",
+      "topic": "sports",
+      "source": {
+        "title": "HIL: 2028 LA Games next target, says TN Strikers' Manpreet Singh",
+        "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/26/hil-2028-la-games-next-target-says-tn-strikers-manpreet-singh",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "KING",
+      "clue": "A Durga Puja scene is being cut from this Shah Rukh Khan film with a regal title",
+      "topic": "entertainment",
+      "source": {
+        "title": "King makers to remove Durga Puja sequence; Siddharth Anand says ‘never wanted to hurt anyone’s sentiments’",
+        "url": "https://www.cinemaexpress.com/hindi/news/2026/Dec/26/king-makers-to-remove-durga-puja-sequence-siddharth-anand-says-never-wanted-to-hurt-anyones-sentiments",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "AMMAR",
+      "clue": "Hezbollah lawmaker Ali, made from morning and a shortened March",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh anti-govt protests",
+        "url": "https://www.newindianexpress.com/world/2026/Dec/26/hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-anti-govt-protests",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "COVERT",
+      "clue": "Kind of filming, in spy-speak, that led a Dutch court to halt sales of Meta's smart glasses",
+      "topic": "current_affairs",
+      "source": {
+        "title": "No more filming on the sly? Netherlands bans Meta smart glasses sales in global first over privacy fears",
+        "url": "https://www.indulgexpress.com/gadgets/2026/Dec/26/no-more-filming-on-the-sly-netherlands-bans-meta-smart-glasses-sales-in-global-first-over-privacy-fears",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "4A",
+          "guess": "BALK"
+        },
+        {
+          "word": "3D",
+          "guess": "VAMPIRE"
+        },
+        {
+          "word": "1A",
+          "guess": "PETERS"
+        },
+        {
+          "word": "7A",
+          "guess": "COVERT"
+        },
+        {
+          "word": "1D",
+          "guess": "PONGAL"
+        },
+        {
+          "word": "6A",
+          "guess": "AMMAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "1A",
+          "guess": "PETERS"
+        },
+        {
+          "word": "1D",
+          "guess": "PONGAL"
+        },
+        {
+          "word": "3D",
+          "guess": "VAMPIRE"
+        },
+        {
+          "word": "7A",
+          "guess": "COVERT"
+        },
+        {
+          "word": "2D",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "6A",
+          "guess": "AMMAR"
+        },
+        {
+          "word": "4A",
+          "guess": "BALK"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PONGAL"
+        },
+        {
+          "word": "7A",
+          "guess": "COVERT"
+        },
+        {
+          "word": "6A",
+          "guess": "AMMAR"
+        },
+        {
+          "word": "1A",
+          "guess": "PETERS"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "VAMPIRE"
+        },
+        {
+          "word": "4A",
+          "guess": "BALK"
+        },
+        {
+          "word": "2D",
+          "guess": "GLASGOW"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}
